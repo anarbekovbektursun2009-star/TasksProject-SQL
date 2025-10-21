@@ -3,6 +3,7 @@
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/src/DMLSessionTasr.sql" value="4465a6cf-356d-4d3b-bead-99e78b4bfb61" />
     <file url="file://$PROJECT_DIR$/src/DdlAutorSession.sql" value="4465a6cf-356d-4d3b-bead-99e78b4bfb61" />
+    <file url="file://$PROJECT_DIR$/src/ExamTask.sql" value="4465a6cf-356d-4d3b-bead-99e78b4bfb61" />
     <file url="file://$PROJECT_DIR$/src/subQueryLMSTask.sql" value="4465a6cf-356d-4d3b-bead-99e78b4bfb61" />
     <file url="file://$PROJECT_DIR$/src/subQuerySession.sql" value="4465a6cf-356d-4d3b-bead-99e78b4bfb61" />
   </component>

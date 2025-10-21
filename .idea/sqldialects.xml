@@ -3,6 +3,7 @@
   <component name="SqlDialectMappings">
     <file url="file://$PROJECT_DIR$/src/DMLSessionTasr.sql" dialect="PostgreSQL" />
     <file url="file://$PROJECT_DIR$/src/DdlAutorSession.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/src/ExamTask.sql" dialect="PostgreSQL" />
     <file url="file://$PROJECT_DIR$/src/subQueryLMSTask.sql" dialect="PostgreSQL" />
     <file url="file://$PROJECT_DIR$/src/subQuerySession.sql" dialect="PostgreSQL" />
   </component>

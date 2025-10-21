@@ -4,7 +4,6 @@ CREATE TABLE Author (
   date_of_birth DATE,
   nationality VARCHAR(50)
 );
-
 ALTER TABLE Author
     ADD COLUMN email VARCHAR(100),
     DROP COLUMN nationality;
